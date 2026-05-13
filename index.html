@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+        }
+        .parent {
+            width: 100%;
+            height: 600px;
+            /* border: 2px solid; */
+            background-color: rgb(42, 43, 62);
+            padding: 10px;
+        }
+        .nav {
+            display: flex;
+            width: 100%;
+            height: 45px;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+        .nav1 {
+            height: 30px;
+            width: 30px;
+            background-color: rgb(255, 105, 97);
+            border-radius: 50%;
+        }
+         .nav2 {
+            height: 30px;
+            width: 30px;
+            background-color: rgb(255, 127, 80);
+            border-radius: 50%;
+        }
+        .nav3 {
+            height: 30px;
+            width: 30px;
+            background-color: rgb(72, 209, 204);
+            border-radius: 50%;
+        }
+        .nav4 {
+            height: 28px;
+            width: 85%;
+            background-color: white;
+            border-radius: 7px;
+            /* padding-right: 90px; */
+        }
+        .childparent {
+            display: flex;
+            justify-content: space-evenly;
+        }
+        .firstchildparent {
+            height: 500px;
+            width: 620px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .firstchildparent1 {
+            height: 23%;
+            width: 100%;
+            background-color: rgb(255, 159, 94);
+        }
+         .firstchildparent2 {
+            height: 72%;
+            width: 100%;
+            background-color: rgb(255, 105, 97);
+        }
+        .secondchildparent {
+            height: 500px;
+            width: 620px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .secondchildparent1 {
+            height: 23%;
+            width: 100%;
+            background-color: rgb(53, 215, 185);
+        }
+         .secondchildparent2 {
+            height: 72%;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-evenly;
+            align-items: center;
+            background-color: rgb(0, 155, 135);
+        }
+        .secondchildparent21 {
+            width: 95%;
+            height: 45%;
+            background-color: rgb(64, 224, 208);
+        }
+         .secondchildparent22 {
+            width: 95%;
+            height: 45%;
+            display: flex;
+            justify-content: space-between;
+        }
+        .secondchildparent221 {
+            width: 48%;
+            height: 100%;
+            background-color: rgb(0, 212, 176);
+        }
+        .secondchildparent222 {
+            width: 48%;
+            height: 100%;
+            background-color: rgb(255, 159, 94);
+        }
+        .secondchildparent {
+            height: 500px;
+            width: 620px;
+        }
+        .parent-child {
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-evenly;
+        }
+    </style>
+</head>
+<body>
+    <div class="parent">
+        <div class="parent-child">
+            <div class="nav">
+                <div class="nav1"></div>
+                <div class="nav2"></div>
+                <div class="nav3"></div>
+                <div class="nav4"></div>
+            </div>
+            <div class="childparent">
+                <div class="firstchildparent">
+                    <div class="firstchildparent1">
+                        
+                    </div>
+                    <div class="firstchildparent2">
+                        
+                    </div>
+                </div>
+                <div class="secondchildparent">
+                     <div class="secondchildparent1">
+                        
+                    </div>
+                    <div class="secondchildparent2">
+                        <div class="secondchildparent21">
+
+                        </div>
+                         <div class="secondchildparent22">
+                              <div class="secondchildparent221">
+
+                              </div>
+                              <div class="secondchildparent222">
+
+                              </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
